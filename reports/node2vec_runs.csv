@@ -1,0 +1,7 @@
+tag,dimensions,p,q,walk_length,num_walks,window_size,epochs,edge_method,seed,val_roc_auc,val_pr_auc,test_roc_auc,test_pr_auc,metrics_path,reuse_embeddings,embeddings_out
+pq_1_4,64,1.0,4.0,30,3,10,2,hadamard,42,0.8716815519450198,0.886927561099886,0.8702098729660803,0.8858199597172635,reports\node2vec_metrics_pq_1_4.json,,reports/emb_pq_1_4.npy
+pq_1_4,64,1.0,4.0,30,3,10,2,hadamard,42,0.8671783659199482,0.8826448205931652,0.8640656745010238,0.8801090846625138,reports\node2vec_metrics_pq_1_4.json,,reports/emb_pq_1_4.npy
+d32_pq_1_1,32,1.0,1.0,30,3,10,2,hadamard,42,0.8538808096167432,0.870284357654998,0.8535618539050058,0.8709626872658779,reports\node2vec_metrics_d32_pq_1_1.json,,
+pq_1_0p25,64,1.0,0.25,30,3,10,2,hadamard,42,0.862791013038637,0.8841120713536759,0.8631788711820978,0.8858677359301858,reports\node2vec_metrics_pq_1_0p25.json,,reports/emb_pq_1_0p25.npy
+pq_1_4_concat,64,1.0,1.0,40,5,10,3,concat,42,0.8514530788663929,0.8475728361472956,0.8555543623759294,0.8522930874393815,reports\node2vec_metrics_pq_1_4_concat.json,reports/emb_pq_1_4.npy,
+pq_1_4_concat,64,1.0,4.0,30,3,10,2,concat,42,0.8514530788663929,0.8475728361472956,0.8555543623759294,0.8522930874393815,reports\node2vec_metrics_pq_1_4_concat.json,reports/emb_pq_1_4.npy,

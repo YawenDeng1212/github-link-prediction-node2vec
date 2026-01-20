@@ -1,0 +1,26 @@
+{
+  "config": {
+    "dimensions": 64,
+    "edge_method": "hadamard",
+    "embeddings_out": "reports/emb_pq_1_0p25.npy",
+    "epochs": 2,
+    "num_walks": 3,
+    "p": 1.0,
+    "q": 0.25,
+    "reuse_embeddings": "",
+    "seed": 42,
+    "tag": "pq_1_0p25",
+    "walk_length": 30,
+    "window_size": 10
+  },
+  "metrics": {
+    "test": {
+      "pr_auc": 0.8858677359301858,
+      "roc_auc": 0.8631788711820978
+    },
+    "val": {
+      "pr_auc": 0.8841120713536759,
+      "roc_auc": 0.862791013038637
+    }
+  }
+}

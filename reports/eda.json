@@ -1,0 +1,17 @@
+{
+  "avg_degree": 15.331724137931035,
+  "density": 0.0004066878203117068,
+  "feature_dims": {
+    "raw_features": 0,
+    "struct_features": 3
+  },
+  "label_distribution": {
+    "0": 27961,
+    "1": 9739
+  },
+  "labeled_nodes": 37700,
+  "largest_component_ratio": 1.0,
+  "num_components": 1,
+  "num_edges": 289003,
+  "num_nodes": 37700
+}

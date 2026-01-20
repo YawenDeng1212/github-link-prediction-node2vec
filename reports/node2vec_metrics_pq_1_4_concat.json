@@ -1,0 +1,26 @@
+{
+  "config": {
+    "dimensions": 64,
+    "edge_method": "concat",
+    "embeddings_out": "",
+    "epochs": 2,
+    "num_walks": 3,
+    "p": 1.0,
+    "q": 4.0,
+    "reuse_embeddings": "reports/emb_pq_1_4.npy",
+    "seed": 42,
+    "tag": "pq_1_4_concat",
+    "walk_length": 30,
+    "window_size": 10
+  },
+  "metrics": {
+    "test": {
+      "pr_auc": 0.8522930874393815,
+      "roc_auc": 0.8555543623759294
+    },
+    "val": {
+      "pr_auc": 0.8475728361472956,
+      "roc_auc": 0.8514530788663929
+    }
+  }
+}

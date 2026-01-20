@@ -1,0 +1,23 @@
+{
+  "config": {
+    "dimensions": 64,
+    "edge_method": "hadamard",
+    "epochs": 2,
+    "num_walks": 3,
+    "p": 1.0,
+    "q": 1.0,
+    "seed": 42,
+    "walk_length": 30,
+    "window_size": 10
+  },
+  "metrics": {
+    "test": {
+      "pr_auc": 0.8815703851427225,
+      "roc_auc": 0.8601664778917878
+    },
+    "val": {
+      "pr_auc": 0.880750915917277,
+      "roc_auc": 0.8600979933190456
+    }
+  }
+}
